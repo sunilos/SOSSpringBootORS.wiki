@@ -11,15 +11,15 @@ This is Online Result Systems application is consist of following modules
 
 **Technologies used**
 
-JDK 1.8
-Spring Boot
-Spring MVC
-Spring AOP
-JUnit
+1. JDK 1.8
+1. Spring Boot
+1. Spring MVC
+1. Spring AOP
+1. JUnit
 
 **Database**
-MySQL
+* MySQL
 
 **Tools**
-Eclipse Neon
-Maven
+1. Eclipse Neon
+1. Maven
